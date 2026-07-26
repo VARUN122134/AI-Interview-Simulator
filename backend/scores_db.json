@@ -1,0 +1,14 @@
+[
+    {
+        "overall_score": 85,
+        "technical_score": 80,
+        "communication_score": 90,
+        "cultural_fit_score": 85,
+        "feedback": "This is a mock evaluation because the Gemini API rate limit was exceeded during simulation. The candidate performed well based on standard parameters.",
+        "recommendation": "Hire",
+        "candidate_name": "Kiran",
+        "job_id": "job-33719a00",
+        "status": "Completed",
+        "session_id": "eb900e3f-f838-4f86-8734-875847097d23"
+    }
+]

@@ -1,0 +1,39 @@
+{
+  "appId": "com.uceariyalur.hostel",
+  "appName": "UCE Hostel",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#050B1A",
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "launchAutoHide": true,
+      "backgroundColor": "#050B1A",
+      "androidSplashResourceName": "splash",
+      "androidScaleType": "CENTER_CROP",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#050B1A"
+    },
+    "PushNotifications": {
+      "presentationOptions": ["badge", "sound", "alert"]
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_icon_config_sample",
+      "iconColor": "#1D6EFF"
+    }
+  },
+  "android": {
+    "buildOptions": {
+      "minSdkVersion": 22,
+      "targetSdkVersion": 33,
+      "compileSdkVersion": 33
+    }
+  },
+  "server": {
+    "androidScheme": "https",
+    "cleartext": false
+  }
+}

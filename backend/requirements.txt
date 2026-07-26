@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+firebase-admin
+pinecone
+google-generativeai
+edge-tts
+python-multipart
+python-dotenv
+PyPDF2

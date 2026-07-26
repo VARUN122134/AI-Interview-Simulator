@@ -1,0 +1,100 @@
+{
+  "demo-job-123": {
+    "job_id": "demo-job-123",
+    "role_description": "Senior Full Stack Engineer",
+    "must_have_skills": "React, Node.js, Python, System Design",
+    "nice_to_have_skills": "AWS, Docker, GraphQL",
+    "created_at": "2026-03-31T07:16:17.683300"
+  },
+  "job-a71e01c3": {
+    "job_id": "job-a71e01c3",
+    "role_description": "Frontend Engineer",
+    "must_have_skills": "React, TypeScript, CSS",
+    "nice_to_have_skills": "",
+    "created_at": "2026-03-31T07:19:40.888820"
+  },
+  "ready-demo-1": {
+    "job_id": "ready-demo-1",
+    "role_description": "Junior Software Engineer",
+    "must_have_skills": "Python, JavaScript, Data Structures",
+    "nice_to_have_skills": "Next.js, FastAPI",
+    "created_at": "2026-04-05T12:00:00.000000"
+  },
+  "demo_job_123": {
+    "job_id": "demo-job-123",
+    "role_description": "Senior Full Stack Engineer",
+    "must_have_skills": "React, Node.js, Python, System Design",
+    "nice_to_have_skills": "AWS, Docker, GraphQL",
+    "created_at": "2026-03-31T07:16:17.683300"
+  },
+  "job-17ff1d4c": {
+    "job_id": "job-17ff1d4c",
+    "role_description": "Backend Developer",
+    "must_have_skills": "Python,Sql,postsql,mongodb",
+    "nice_to_have_skills": "Linux Server",
+    "created_at": "2026-04-08T15:21:08.977313"
+  },
+  "job-55fcdaed": {
+    "job_id": "job-55fcdaed",
+    "role_description": "Backend Developer",
+    "must_have_skills": "Python",
+    "nice_to_have_skills": "Linux Server",
+    "created_at": "2026-04-08T15:38:34.962186"
+  },
+  "job-c97f50b1": {
+    "job_id": "job-c97f50b1",
+    "role_description": "Python Developer",
+    "must_have_skills": "Python",
+    "nice_to_have_skills": "Networking",
+    "created_at": "2026-04-08T15:42:07.225491"
+  },
+  "job-e55e8dbc": {
+    "job_id": "job-e55e8dbc",
+    "role_description": "SQL",
+    "must_have_skills": "SQL",
+    "nice_to_have_skills": "Linux",
+    "created_at": "2026-04-08T16:00:48.715395"
+  },
+  "job-33719a00": {
+    "job_id": "job-33719a00",
+    "role_description": "HR",
+    "must_have_skills": "Communication",
+    "nice_to_have_skills": "Python",
+    "created_at": "2026-04-08T17:08:13.497774"
+  },
+  "job-e8e1145b": {
+    "job_id": "job-e8e1145b",
+    "role_description": "senior developer",
+    "must_have_skills": "python,java,sql",
+    "nice_to_have_skills": "docker",
+    "created_at": "2026-04-09T08:33:32.800326"
+  },
+  "job-1c14c56d": {
+    "job_id": "job-1c14c56d",
+    "role_description": "developer",
+    "must_have_skills": "python,java,html",
+    "nice_to_have_skills": "linux,exel,leadership ",
+    "created_at": "2026-04-14T17:06:00.271586"
+  },
+  "job-e07cf4e5": {
+    "job_id": "job-e07cf4e5",
+    "role_description": "developer",
+    "must_have_skills": "python,java",
+    "nice_to_have_skills": "c++,sql",
+    "created_at": "2026-04-18T11:37:55.634267"
+  },
+  "job-ca70c042": {
+    "job_id": "job-ca70c042",
+    "role_description": "developer",
+    "must_have_skills": "python,java",
+    "nice_to_have_skills": "linux",
+    "created_at": "2026-05-05T10:48:18.530017"
+  },
+  "job-611982a9": {
+    "job_id": "job-611982a9",
+    "role_description": "ui and ux",
+    "must_have_skills": "python ,jawa",
+    "nice_to_have_skills": "mongo db",
+    "created_at": "2026-05-05T11:01:41.632766"
+  }
+}
